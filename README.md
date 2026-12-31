@@ -63,127 +63,77 @@ The global cybersecurity and threat protection market is valued at over **$200B+
 
 ## Open-Source GitHub Projects
 
-
-
-- **[Wazuh](https://github.com)**  
-
-  Comprehensive open-source security platform uniting XDR and SIEM capabilities for endpoint protection, log analysis, file integrity monitoring, and compliance.
-
-
-
-- **[Suricata](https://github.com)**  
-
-  High-performance, multi-threaded open-source network intrusion detection (IDS), intrusion prevention (IPS), and network security monitoring engine.
-
-
-
-- **[Zeek](https://github.com)**  
-
-  Powerful open-source network analysis framework converting raw network traffic into structured, high-level transaction logs for deep threat hunting.
-
-
-
-- **[Falco](https://github.com)**  
-
-  CNCF-graduated open-source cloud-native runtime security tool using Linux eBPF and kernel probes to detect anomalous container and host behavior in real time.
-
-
-
-- **[Velociraptor](https://github.com)**  
-
-  Advanced open-source endpoint visibility, digital forensics, and incident response (DFIR) platform enabling rapid live queries across thousands of hosts.
-
-
-
-- **[OSSEC](https://github.com)**  
-
-  Scalable, multi-platform open-source Host-based Intrusion Detection System (HIDS) performing log analysis, rootkit detection, and active response.
-
-
-
-- **[Osquery](https://github.com)**  
-
-  Open-source operating system instrumentation framework exposing macOS, Windows, and Linux endpoints as a high-performance relational SQL database.
-
-
-
-- **[MISP (Malware Information Sharing Platform)](https://github.com)**  
-
-  Leading open-source threat intelligence platform for gathering, sharing, storing, and correlating Indicators of Compromise (IoCs) and threat actor data.
-
-
-
-- **[OpenCTI](https://github.com)**  
-
-  Modern open-source Cyber Threat Intelligence platform structuring technical and non-technical threat knowledge using STIX 2 standards and graph relationships.
-
-
-
-- **[TheHive](https://github.com)**  
-
-  Scalable open-source Security Incident Response Platform (SIRP) tightly integrated with MISP and Cortex for collaborative SOC case management.
-
-
-
-- **[Shuffle](https://github.com)**  
-
-  Open-source Security Orchestration, Automation, and Response (SOAR) platform enabling drag-and-drop incident response playbooks across security tools.
-
-
-
-- **[Security Onion](https://github.com)**  
-
-  Free and open-source Linux distribution for threat hunting, enterprise security monitoring, and log management integrating Suricata, Zeek, Elastic, and Wazuh.
-
-
-
-- **[Tetragon (Cilium)](https://github.com)**  
-
-  Open-source eBPF-based security observability and runtime enforcement engine providing real-time syscall filtering and process isolation in Kubernetes.
-
-
-
-- **[Trivy](https://github.com)**  
-
+- **[Trivy](https://github.com/aquasecurity/trivy)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
   Fast, all-in-one open-source vulnerability, misconfiguration, secret, and SBOM scanner for container images, filesystems, Git repos, and Kubernetes clusters.
 
-
-
-- **[Nuclei](https://github.com)**  
-
+- **[Nuclei](https://github.com/projectdiscovery/nuclei)** [![GitHub stars](https://img.shields.io/github/stars/projectdiscovery/nuclei?style=social&color=white)](https://github.com/projectdiscovery/nuclei/stargazers)  
   Fast, customizable open-source vulnerability scanner powered by community-curated YAML templates to detect CVEs, misconfigurations, and exposed panels.
 
+- **[Osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+  Open-source operating system instrumentation framework exposing macOS, Windows, and Linux endpoints as a high-performance relational SQL database.
 
+- **[OWASP ZAP](https://github.com/zaproxy/zaproxy)** [![GitHub stars](https://img.shields.io/github/stars/zaproxy/zaproxy?style=social&color=white)](https://github.com/zaproxy/zaproxy/stargazers)  
+  Automated open-source web application penetration testing and Dynamic Application Security Testing (DAST) tool.
 
-- **[CrowdSec](https://github.com)**  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+  Comprehensive open-source security platform uniting XDR and SIEM capabilities for endpoint protection, log analysis, file integrity monitoring, and compliance.
 
+- **[Kubescape](https://github.com/kubescape/kubescape)** [![GitHub stars](https://img.shields.io/github/stars/kubescape/kubescape?style=social&color=white)](https://github.com/kubescape/kubescape/stargazers)  
+  Open-source Kubernetes security platform providing risk analysis, security compliance, RBAC visualizer, and image vulnerability scanning.
+
+- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
   Modern open-source, collaborative intrusion prevention system (IPS) analyzing behavior logs to block malicious IPs and share real-time threat intelligence.
 
+- **[Sigma](https://github.com/SigmaHQ/sigma)** [![GitHub stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
+  Generic, vendor-agnostic SIEM detection rules convertible into Elastic, Splunk, QRadar, and OpenSearch queries.
 
-
-- **[Snort](https://github.com)**  
-
-  Classic open-source network intrusion prevention and detection system capable of real-time traffic analysis and packet logging on IP networks.
-
-
-
-- **[YARA](https://github.com)**  
-
+- **[YARA](https://github.com/VirusTotal/yara)** [![GitHub stars](https://img.shields.io/github/stars/VirusTotal/yara?style=social&color=white)](https://github.com/VirusTotal/yara/stargazers)  
   Industry-standard open-source pattern-matching Swiss Army knife for malware researchers to identify, classify, and hunt malware families.
 
+- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+  CNCF-graduated open-source cloud-native runtime security tool using Linux eBPF and kernel probes to detect anomalous container and host behavior in real time.
 
+- **[Zeek](https://github.com/zeek/zeek)** [![GitHub stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers)  
+  Powerful open-source network analysis framework converting raw network traffic into structured, high-level transaction logs for deep threat hunting.
 
-### Additional Strong Open-Source Options
+- **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** [![GitHub stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
+  Modern open-source Cyber Threat Intelligence platform structuring technical and non-technical threat knowledge using STIX 2 standards and graph relationships.
 
+- **[MISP (Malware Information Sharing Platform)](https://github.com/MISP/MISP)** [![GitHub stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
+  Leading open-source threat intelligence platform for gathering, sharing, storing, and correlating Indicators of Compromise (IoCs) and threat actor data.
 
+- **[Suricata](https://github.com/OISF/suricata)** [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
+  High-performance, multi-threaded open-source network intrusion detection (IDS), intrusion prevention (IPS), and network security monitoring engine.
 
-- **[Sigma](https://github.com)** for generic, vendor-agnostic SIEM detection rules convertible into Elastic, Splunk, QRadar, and OpenSearch queries.
+- **[Snort](https://github.com/snort3/snort3)** [![GitHub stars](https://img.shields.io/github/stars/snort3/snort3?style=social&color=white)](https://github.com/snort3/snort3/stargazers)  
+  Classic open-source network intrusion prevention and detection system capable of real-time traffic analysis and packet logging on IP networks.
 
-- **[GRR Rapid Response](https://github.com)** for remote live forensics and incident response investigations across enterprise fleets.
+- **[Tetragon (Cilium)](https://github.com/cilium/tetragon)** [![GitHub stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
+  Open-source eBPF-based security observability and runtime enforcement engine providing real-time syscall filtering and process isolation in Kubernetes.
 
-- **[Tracee (Aqua Security)](https://github.com)** for eBPF-powered Linux runtime security and forensics tracing system calls and behavioral patterns.
+- **[TheHive](https://github.com/TheHive-Project/TheHive)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
+  Scalable open-source Security Incident Response Platform (SIRP) tightly integrated with MISP and Cortex for collaborative SOC case management.
 
-- **[OWASP ZAP](https://github.com)** for automated open-source web application penetration testing and Dynamic Application Security Testing (DAST).
+- **[Velociraptor](https://github.com/Velocidex/velociraptor)** [![GitHub stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
+  Advanced open-source endpoint visibility, digital forensics, and incident response (DFIR) platform enabling rapid live queries across thousands of hosts.
+
+- **[Tracee (Aqua Security)](https://github.com/aquasecurity/tracee)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/tracee?style=social&color=white)](https://github.com/aquasecurity/tracee/stargazers)  
+  eBPF-powered Linux runtime security and forensics tracing system calls and behavioral patterns.
+
+- **[Shuffle](https://github.com/Shuffle/Shuffle)** [![GitHub stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
+  Open-source Security Orchestration, Automation, and Response (SOAR) platform enabling drag-and-drop incident response playbooks across security tools.
+
+- **[GRR Rapid Response](https://github.com/google/grr)** [![GitHub stars](https://img.shields.io/github/stars/google/grr?style=social&color=white)](https://github.com/google/grr/stargazers)  
+  Remote live forensics and incident response investigations across enterprise fleets.
+
+- **[Coraza WAF](https://github.com/corazawaf/coraza)** [![GitHub stars](https://img.shields.io/github/stars/corazawaf/coraza?style=social&color=white)](https://github.com/corazawaf/coraza/stargazers)  
+  Enterprise-grade, OWASP-compatible open-source Web Application Firewall (WAF) written in Go.
+
+- **[Security Onion](https://github.com/Security-Onion-Solutions/securityonion)** [![GitHub stars](https://img.shields.io/github/stars/Security-Onion-Solutions/securityonion?style=social&color=white)](https://github.com/Security-Onion-Solutions/securityonion/stargazers)  
+  Free and open-source Linux distribution for threat hunting, enterprise security monitoring, and log management integrating Suricata, Zeek, Elastic, and Wazuh.
+
+- **[OSSEC](https://github.com/ossec/ossec-hids)** [![GitHub stars](https://img.shields.io/github/stars/ossec/ossec-hids?style=social&color=white)](https://github.com/ossec/ossec-hids/stargazers)  
+  Scalable, multi-platform open-source Host-based Intrusion Detection System (HIDS) performing log analysis, rootkit detection, and active response.
 
 - Many community **MITRE ATT&CK detection rule packs** and **threat-hunting Jupyter notebooks** for proactive SOC operations.
 
