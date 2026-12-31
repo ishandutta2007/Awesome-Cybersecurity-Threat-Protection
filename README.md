@@ -1,18 +1,12 @@
-# Awesome-Cybersecurity-Threat-Protection
+# Awesome Cybersecurity & Threat Protection
 
-## Top Cybersecurity & Threat Protection Ecosystem
+## Best Cybersecurity, SIEM, XDR, EDR & Threat Protection Tools Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on SIEM, XDR/EDR, Intrusion Detection, Threat Intelligence & Cloud Workload Protection*  
-
+**Curated List of Enterprise SaaS Security Platforms & Open-Source GitHub Projects**  
+*Focused on SIEM, XDR/EDR, CNAPP, Network Intrusion Detection (IDS/IPS), eBPF Runtime Security, SOAR & Threat Intelligence*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Cybersecurity & Threat Protection**. These tools provide real-time endpoint detection and response (EDR/XDR), security information and event management (SIEM), network intrusion detection, threat intelligence aggregation, vulnerability scanning, and automated incident response across cloud and hybrid environments.
+This repository tracks the top **commercial SaaS cybersecurity platforms** and **open-source threat protection projects** for modern Security Operations Centers (SOC). These tools provide real-time endpoint detection and response (EDR/XDR), security information and event management (SIEM), cloud-native application protection (CNAPP), network intrusion detection, threat intelligence aggregation, vulnerability scanning, and automated incident response (SOAR) across cloud, Kubernetes, and hybrid environments.
 
 
 
