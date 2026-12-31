@@ -1,3 +1,5 @@
+![Awesome Cybersecurity & Threat Protection Banner](assets/banner.svg)
+
 # Awesome Cybersecurity & Threat Protection
 
 ## Best Cybersecurity, SIEM, XDR, EDR & Threat Protection Tools Ecosystem
