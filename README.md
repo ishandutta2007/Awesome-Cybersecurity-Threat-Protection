@@ -177,7 +177,18 @@ Star the repo if you find it useful!
 
 ---
 
+## 📈 Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cybersecurity-Threat-Protection&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cybersecurity-Threat-Protection&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cybersecurity & Threat Protection**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** this repository with your team and the broader security community.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007)
+[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
+
+---
 
 **Made for SOC analysts, threat hunters, security engineers, and open-source defenders.**  
 
