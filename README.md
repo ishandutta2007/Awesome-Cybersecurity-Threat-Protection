@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global cybersecurity and threat protection market is valued at over **$200B+ annually** (with SIEM, XDR, and CNAPP representing the fastest-growing segments at ~15–20% CAGR). The sector is **moderately fragmented**: hyperscalers and platform giants (Microsoft, Palo Alto Networks, CrowdStrike) are consolidating market share through bundled XDR/CNAPP suites, while specialized vendors and open-source ecosystems thrive in niche detection, runtime eBPF security, and threat intelligence.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
