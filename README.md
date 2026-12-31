@@ -24,7 +24,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -36,11 +36,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global cybersecurity and threat protection market is valued at over **$200B+ annually** (with SIEM, XDR, and CNAPP representing the fastest-growing segments at ~15–20% CAGR). The sector is **moderately fragmented**: hyperscalers and platform giants (Microsoft, Palo Alto Networks, CrowdStrike) are consolidating market share through bundled XDR/CNAPP suites, while specialized vendors and open-source ecosystems thrive in niche detection, runtime eBPF security, and threat intelligence.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ The global cybersecurity and threat protection market is valued at over **$200B+
 
 
 
-## Open-Source GitHub Projects
+## 🛡️ Open-Source GitHub Projects
 
 - **[Trivy](https://github.com/aquasecurity/trivy)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
   Fast, all-in-one open-source vulnerability, misconfiguration, secret, and SBOM scanner for container images, filesystems, Git repos, and Kubernetes clusters.
@@ -139,7 +139,7 @@ The global cybersecurity and threat protection market is valued at over **$200B+
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -157,7 +157,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
